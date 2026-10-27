@@ -1,10 +1,4 @@
-### 👋 大肥鱼 · wwww1239
-
-自用为主的小工具，顺手开源。看盘、量化、Python 折腾党。
-
----
-
-#### 🐊 鳄鱼派 · 沪深300 基差悬浮窗
+## 🐊 鳄鱼派 · 沪深300 基差悬浮窗
 
 [![Release](https://img.shields.io/badge/release-v1.0.0-orange)](https://github.com/wwwwww1239/hs300-basis-widget/releases)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://github.com/wwwwww1239/hs300-basis-widget)
