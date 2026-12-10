@@ -31,9 +31,20 @@
 
 <table>
   <tr>
-    <td width="100%">
-      <strong>🚧 作品整理中 · Coming Soon</strong><br/>
-      <sub>后续开发的桌面效率工具、脚本小工具将陆续归档到这里。</sub>
+    <td width="96" align="center">
+      <a href="https://github.com/wwwwww1239/win-cursor-lock">
+        <img src="https://raw.githubusercontent.com/wwwwww1239/win-cursor-lock/main/icon.png" width="64" alt="CursorLock" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/wwwwww1239/win-cursor-lock">🔒 CursorLock · 多屏鼠标锁定</a></strong>
+      &nbsp;
+      <a href="https://github.com/wwwwww1239/win-cursor-lock/releases"><img src="https://img.shields.io/badge/release-v1.0.0-orange?style=flat-square" alt="Release" /></a>
+      <img src="https://img.shields.io/badge/Windows-C%23%20%2F%20PS1-0078D6?style=flat-square" alt="Windows" />
+      <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT" />
+      <br/>
+      接多屏时防止鼠标飞到副屏、同时保持所有屏幕正常亮着；底层 <code>WH_MOUSE_LL</code> 拦截越界事件 + <code>ClipCursor</code>，免安装无依赖（提供 <code>CursorLock.exe</code> 与脚本版）。<br/>
+      <sub><a href="https://github.com/wwwwww1239/win-cursor-lock/releases">→ 下载 exe / 脚本</a> · <a href="https://github.com/wwwwww1239/win-cursor-lock">→ 查看源码</a></sub>
     </td>
   </tr>
 </table>
@@ -41,6 +52,7 @@
 <!--
 新增「实用小工具」模板（复制 <tr>...</tr> 放到上面 <table> 内即可）：
   <tr>
+    <td width="96" align="center">🔧</td>
     <td>
       <strong><a href="https://github.com/wwwwww1239/仓库名">🔧 工具名称</a></strong>
       &nbsp;<code>Python</code> <code>Windows</code><br/>
@@ -56,25 +68,25 @@
 
 > 面向看盘、盘中情绪观察与量化辅助的轻量看板与工具。
 
-### 🐊 鳄鱼派 · 沪深300 基差悬浮窗
-
-[![Release](https://img.shields.io/badge/release-v1.0.0-orange?style=flat-square)](https://github.com/wwwwww1239/hs300-basis-widget/releases)
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square)](https://github.com/wwwwww1239/hs300-basis-widget)
-[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/wwwwww1239/hs300-basis-widget/blob/main/LICENSE)
-
-贴在屏幕角落的迷你基差看板：**基差 = 沪深300 现货 − IF 持仓量加权价**（对齐文华「300股指加权」口径，自动换月）。
-置顶悬浮、**按 `Win+D` 显示桌面也不会被最小化**（原生 `WS_EX_TOOLWINDOW`，无需安装 AutoHotkey），点一下即可展开各 IF 合约的最新价 / 涨跌 / 持仓 / 权重。
-
-<div align="center">
-  <a href="https://github.com/wwwwww1239/hs300-basis-widget">
-    <img src="https://raw.githubusercontent.com/wwwwww1239/hs300-basis-widget/main/docs/hero.png" width="760" alt="沪深300 基差悬浮窗">
-  </a>
-</div>
-
-> 💡 **为什么做这个工具？**
-> 基差是期现之间的「情绪计」：机构拿 IF 做空对冲会把期货压得比现货便宜；**基差缩小说明对冲在退潮，情绪在修复**。这个小窗把这一件事单独拎出来，249×124 像素钉在角落，不挡看盘。
-
-**[→ 下载 exe（免安装）](https://github.com/wwwwww1239/hs300-basis-widget/releases)** &nbsp;·&nbsp; **[→ 查看源码](https://github.com/wwwwww1239/hs300-basis-widget)**
+<table>
+  <tr>
+    <td width="250" align="center">
+      <a href="https://github.com/wwwwww1239/hs300-basis-widget">
+        <img src="https://raw.githubusercontent.com/wwwwww1239/hs300-basis-widget/main/docs/hero.png" width="230" alt="沪深300 基差悬浮窗" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/wwwwww1239/hs300-basis-widget">🐊 鳄鱼派 · 沪深300 基差悬浮窗</a></strong>
+      &nbsp;
+      <a href="https://github.com/wwwwww1239/hs300-basis-widget/releases"><img src="https://img.shields.io/badge/release-v1.0.0-orange?style=flat-square" alt="Release" /></a>
+      <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT" />
+      <br/>
+      249×124 像素迷你基差看板：<strong>基差 = 沪深300 现货 − IF 持仓量加权价</strong>（自动换月）。原生 <code>WS_EX_TOOLWINDOW</code> 置顶悬浮，按 <code>Win+D</code> 也不会被最小化，点开可看各合约最新价 / 持仓 / 权重。<br/>
+      <sub><a href="https://github.com/wwwwww1239/hs300-basis-widget/releases">→ 下载 exe（免安装）</a> · <a href="https://github.com/wwwwww1239/hs300-basis-widget">→ 查看源码</a></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -94,6 +106,7 @@
 <!--
 新增「插件」模板（复制 <tr>...</tr> 放到上面 <table> 内即可）：
   <tr>
+    <td width="96" align="center">🧩</td>
     <td>
       <strong><a href="https://github.com/wwwwww1239/仓库名">🧩 插件名称</a></strong>
       &nbsp;<code>Extension</code><br/>
